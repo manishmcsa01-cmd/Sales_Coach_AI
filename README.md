@@ -1,6 +1,6 @@
 # Sales Coach AI — Field Sales Intelligence Platform
 
-An AI-powered coaching assistant for GCash's field sales team — Distributor Sales Personnel (DSPs), Sales Managers, and Admins. Built on **AWS** with **LangGraph** multi-agent orchestration and **Amazon Bedrock** (Claude 3.5 Sonnet).
+An AI-powered coaching assistant  field sales team — Distributor Sales Personnel (DSPs), Sales Managers, and Admins. Built on **AWS** with **LangGraph** multi-agent orchestration and **Amazon Bedrock** (Claude 3.5 Sonnet).
 
 ---
 
