@@ -264,14 +264,14 @@ After the ECS service starts, you can access via:
 | Dataset | Rows | Description |
 |---|---|---|
 | `areas.csv` | 5 | Sales territories (NCR, Visayas, Mindanao) |
-| `products.csv` | 10 | GCash products (Cash-In, GCredit, GSave, etc.) |
+| `products.csv` | 10 |  products (Cash-In, GCredit, GSave, etc.) |
 | `managers.csv` | 5 | Sales managers |
 | `dsps.csv` | 40 | Field sales representatives |
 | `merchants.csv` | 200 | Business owners (sari-sari stores, pharmacies) |
 | `outlets.csv` | 708 | Store locations with GPS coordinates |
 | `assignments.csv` | 708 | DSP-Outlet mappings |
 | `outlet_scores.csv` | 708 | AI priority scores & risk factors |
-| `transactions.csv` | 50,000 | 90 days of GCash transactions (PHP) |
+| `transactions.csv` | 50,000 | 90 days of transactions (PHP) |
 | `visit_logs.csv` | 16,840 | DSP field visit records |
 | `action_recommendations.csv` | 500 | AI action items |
 | `outlet_products.csv` | 3,872 | Product activations per outlet |
